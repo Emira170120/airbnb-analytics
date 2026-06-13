@@ -1,0 +1,63 @@
+[0m22:14:04.195137 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F02A416600>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F02A417800>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F02A415880>]}
+
+
+============================== 22:14:04.203678 | 13bc6d66-203c-49e7-98c8-1265b86df195 ==============================
+[0m22:14:04.203678 [info ] [MainThread]: Running with dbt=1.11.11
+[0m22:14:04.204703 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\LENOVO\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt init airbnb_analytics', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m22:14:04.221675 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\LENOVO\.dbt
+[0m22:14:04.223736 [debug] [MainThread]: Starter project path: C:\Users\LENOVO\airbnb-analytics\venv\Lib\site-packages\dbt\include\starter_project
+[0m22:14:04.239762 [info ] [MainThread]: 
+Your new dbt project "airbnb_analytics" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m22:14:04.240766 [info ] [MainThread]: Setting up your profile.
+[0m22:18:30.012438 [info ] [MainThread]: Profile airbnb_analytics written to C:\Users\LENOVO\.dbt\profiles.yml using target's sample configuration. Once updated, you'll be able to start developing with dbt.
+[0m22:18:30.013380 [debug] [MainThread]: Command `dbt init` succeeded at 22:18:30.013380 after 265.94 seconds
+[0m22:18:30.013380 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F029C54CB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F02A031AF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F029DFACF0>]}
+[0m22:18:30.014411 [debug] [MainThread]: Flushing usage events
+[0m22:18:30.662414 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:23:07.110784 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000232AC6267E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000232ACC0D970>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000232AC131010>]}
+
+
+============================== 22:23:07.114816 | 048c5bc7-69b6-49b8-b693-387428c33366 ==============================
+[0m22:23:07.114816 [info ] [MainThread]: Running with dbt=1.11.11
+[0m22:23:07.114816 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\LENOVO\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt init airbnb_analytics', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m22:23:07.131736 [info ] [MainThread]: A project called airbnb_analytics already exists here.
+[0m22:23:07.133240 [debug] [MainThread]: Command `dbt init` succeeded at 22:23:07.133240 after 0.16 seconds
+[0m22:23:07.134262 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000232AE1075C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000232AC9AE660>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000232AC9AD880>]}
+[0m22:23:07.134262 [debug] [MainThread]: Flushing usage events
+[0m22:23:07.788511 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:24:51.095914 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CE030CEA20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CE03A21370>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CE03A231A0>]}
+
+
+============================== 22:24:51.099094 | f612316c-6323-4e88-9c4c-6620667fed8f ==============================
+[0m22:24:51.099094 [info ] [MainThread]: Running with dbt=1.11.11
+[0m22:24:51.100601 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\LENOVO\\.dbt', 'invocation_command': 'dbt init airbnb_analytics', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m22:24:51.115800 [info ] [MainThread]: A project called airbnb_analytics already exists here.
+[0m22:24:51.116815 [debug] [MainThread]: Command `dbt init` succeeded at 22:24:51.116815 after 0.15 seconds
+[0m22:24:51.117830 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CE02916FF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CE04002240>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CE00524080>]}
+[0m22:24:51.117830 [debug] [MainThread]: Flushing usage events
+[0m22:24:51.772999 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:25:39.501171 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A6659727E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A6667D9EB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A666173530>]}
+
+
+============================== 22:25:39.505537 | 19e7d1ad-ad5a-41b9-ad00-e4ee859fc880 ==============================
+[0m22:25:39.505537 [info ] [MainThread]: Running with dbt=1.11.11
+[0m22:25:39.506550 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\LENOVO\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'invocation_command': 'dbt init airbnb_analytics', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m22:25:39.524088 [info ] [MainThread]: A project called airbnb_analytics already exists here.
+[0m22:25:39.525091 [debug] [MainThread]: Command `dbt init` succeeded at 22:25:39.525091 after 0.15 seconds
+[0m22:25:39.526266 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A6657B8B00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A66673FB60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A6663A2450>]}
+[0m22:25:39.526266 [debug] [MainThread]: Flushing usage events
+[0m22:25:40.157009 [debug] [MainThread]: An error was encountered while trying to flush usage events

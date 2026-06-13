@@ -1,0 +1,21 @@
+version: 2
+
+seeds:
+  - name: listings
+    config:
+      column_types:
+        id: bigint
+        host_id: bigint
+        accommodates: bigint
+        minimum_nights: bigint
+        price: varchar
+        created_at: varchar
+        updated_at: varchar
+      ignore_errors: true
+
+  - name: reviews
+    config:
+      column_types:
+        listing_id: bigint
+        date: varchar
+      ignore_errors: true
