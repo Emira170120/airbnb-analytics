@@ -1,0 +1,15 @@
+# Fichiers trop lourds pour GitHub
+*.duckdb
+airbnb_analytics/seeds/reviews.csv
+
+# Environnement virtuel
+venv/
+
+# dbt
+airbnb_analytics/target/
+airbnb_analytics/dbt_packages/
+airbnb_analytics/logs/
+
+# Python
+__pycache__/
+*.pyc
